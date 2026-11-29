@@ -11,7 +11,7 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.70.2",
     "@types/node": "24.19.4",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "wrangler": "4.168.0"
   },
   "scripts": {
