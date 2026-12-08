@@ -9,7 +9,7 @@
     "@getcirrus/pds": "^0.20.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.0",
+    "@cloudflare/vite-plugin": "1.72.1",
     "@types/node": "24.19.4",
     "vite": "8.4.1",
     "wrangler": "4.171.0"
