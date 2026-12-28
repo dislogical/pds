@@ -43,8 +43,8 @@ packages:
       '@atcute/cbor': ^2.0.0
       '@atcute/cid': ^2.0.0
 
-  '@atcute/cbor@2.3.8':
-    resolution: {integrity: sha512-gazXBcNTr2U3cRaCjfRbq2GKHJnWapUUA3mgehL+0tbVXEty2wf/LIwF9z46gjqjX2DYGGwkybF8lTI3dzHaNQ==}
+  '@atcute/cbor@2.3.9':
+    resolution: {integrity: sha512-jDSLGVZtCmboHXA2cM/IGj0a4yCDCynEOZ1xKRRkU/yzOaATmQx8stJQ4QCGTfOEn25v+bcWQMOHfgzeUQ8g0g==}
     peerDependencies:
       '@atcute/cid': ^2.5.0
 
@@ -92,8 +92,8 @@ packages:
       '@atcute/cbor': ^2.0.0
       '@atcute/cid': ^2.5.0
 
-  '@atcute/multibase@1.2.5':
-    resolution: {integrity: sha512-cReTONgYpQo/VHD3ZmzPNoyBKJgSk1J4h//cvvdVVJBMar+SjlQ/sUXeTjQfuyfmDKv+TLKhmutLcvbMcQ9Rvw==}
+  '@atcute/multibase@1.2.6':
+    resolution: {integrity: sha512-Lm56To8GpvLAQE1gJfrLUulRPvfVMvcjso2dJeMDPD8MQ+L5tvJLS7/NgjUhyBRo1OnXx8dzE9RGyA91e9iyAg==}
 
   '@atcute/repo@0.1.5':
     resolution: {integrity: sha512-VFQhAJmgD2oX7Zz6zNRKZeWwYPJu5JsluNt2UiOCXdnbhAPC9z9SdhLzPceWeZB1a/IuFTMgIgDE5SGUZmgJCg==}
@@ -102,20 +102,20 @@ packages:
       '@atcute/cid': ^2.0.0
       '@atcute/lexicons': ^1.0.0
 
-  '@atcute/tid@1.1.4':
-    resolution: {integrity: sha512-RVjGAxu+WgcQjs7AkicZKOqLOncnuXh7a0xUHTfXTYZjXSszB7jBLgrcLWjpU0mBTko9dT+GajsXAcBGYmzYKQ==}
+  '@atcute/tid@1.1.5':
+    resolution: {integrity: sha512-2bdeUl9xDMsyTEk46V8yRN8T12f6DHiO1G6VezVGntje9rKjwYyX+iHRwl6KvKyM3MrTFxPn4jo5KdtZ6OEsbA==}
 
   '@atcute/time-ms@1.3.3':
     resolution: {integrity: sha512-FeK2Xsv4ymP+PoTWtmMFuJmpxDBQsj+jNMnd/YpIm3etcIPj1YFb7DeTAG1c/Xvp8AM38MLdqUCc35/mANnBtw==}
 
-  '@atcute/uint8array@1.2.1':
-    resolution: {integrity: sha512-qsDY5lKIutT5FJeVOD3Au0OxqRJjEd5UKm4z7zM0kMQFX4vMKfBIEmBMDAEUpwZXlpxkvGhVZ1PEu67BG9o8cw==}
+  '@atcute/uint8array@1.2.2':
+    resolution: {integrity: sha512-7cHc1hdcTdaPjdgB5B2R3pNPjIBx3PFG/jMnba7ZT1LuWnpVrJ3J3dEHXi2teHQKe6KQp3fqd5ACV040Vhnwrg==}
 
   '@atcute/util-fetch@1.0.5':
     resolution: {integrity: sha512-qjHj01BGxjSjIFdPiAjSARnodJIIyKxnCMMEcXMESo9TAyND6XZQqrie5fia+LlYWVXdpsTds8uFQwc9jdKTig==}
 
-  '@atcute/util-text@1.3.4':
-    resolution: {integrity: sha512-u2UAM7iSM09sQaSG9jtxWFSPgB8boVj50/BoyMvYnhVgGBu+nXIuAcdDUQCsZA44YZgTPPhN/b86JX+jH7SPzQ==}
+  '@atcute/util-text@1.3.5':
+    resolution: {integrity: sha512-FomXB8I4MqWCOiQTzn3ITuuhwl+ZhZZOm14VJAevSAvnkswwlo0w1jHCrDCQpMRlEvuJ4y/LBikLxj8mdalABg==}
 
   '@atcute/varint@2.0.3':
     resolution: {integrity: sha512-z+tnyZvNvdDLzfXP2ufY40stWeYBh5U7xs5LKWljSDtL2XenJHDXOBk1suQ8PTibW3Sk0yAejt14YY6VDP8PhA==}
@@ -151,8 +151,8 @@ packages:
   '@atproto/lex-cbor@0.0.3':
     resolution: {integrity: sha512-N8lCV3kK5ZcjSOWxKLWqzlnaSpK4isjXRZ0EqApl/5y9KB64s78hQ/U3KIE5qnPRlBbW5kSH3YACoU27u9nTOA==}
 
-  '@atproto/lex-cbor@0.1.12':
-    resolution: {integrity: sha512-b8k6WEN9XwPU+iJuFUWrpy8wnVeOIQF7rDfNVUwfzoCwatFfTF6LdkaoquPFclIX9qwz6ZY1mNrDu3MlZqZ7Cw==}
+  '@atproto/lex-cbor@0.1.13':
+    resolution: {integrity: sha512-C+jKb1lXio04kxA2mmb6hTcY1qdT7DXRcWXl/GDo7aTDnJohqPzVtaZVRhCsPUjjz2bA8mLgur21G/HBX6gDPw==}
     engines: {node: '>=22'}
 
   '@atproto/lex-data@0.0.11':
@@ -164,8 +164,8 @@ packages:
   '@atproto/lex-data@0.0.3':
     resolution: {integrity: sha512-ivo1IpY/EX+RIpxPgCf4cPhQo5bfu4nrpa1vJCt8hCm9SfoonJkDFGa0n4SMw4JnXZoUcGcrJ46L+D8bH6GI2g==}
 
-  '@atproto/lex-data@0.1.12':
-    resolution: {integrity: sha512-6YZEBboH173tn2drWhiTMe1q5bCrkEJXwFOOLWQW0+7RqRn3qdMlo3YzorLE2rBNSkcezXNKGqCaBq+xn5Ylsg==}
+  '@atproto/lex-data@0.1.13':
+    resolution: {integrity: sha512-UBcGlNgrAJZ+5QCD5VqwMZAI39ApBuLCtCb2pdWpbHeu3saOuN07xLgRNAeG0I+N0E4mG5gOc7Wb017iUp2bcQ==}
     engines: {node: '>=22'}
 
   '@atproto/lex-json@0.0.11':
@@ -178,8 +178,8 @@ packages:
     resolution: {integrity: sha512-ZsU6qtE0eM5P+gzdZseHwRjOAXIt8K5Q+5Q+clMo6y0VV72ieTUK5WcffNFkj6+NUJIBKGy3QmlbnI6eu4xBZA==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-schema@0.4.1':
-    resolution: {integrity: sha512-f9Nz/63w7lsolMtKTkyiwQ1BXa0tujWx2usUwhiCdOudHEuBwM5dYVzQLzvI7aF6K0XtAXpKS99ryHOB0+maKg==}
+  '@atproto/lex-schema@0.4.3':
+    resolution: {integrity: sha512-1Y+sAqKlJnT1xYUwZDS6OIWMwmgSyK0IIzrLZ8ZbJdlbz9q9teYPGrAyKLUaCMc4q5MItB31xafq3snfGH5+zQ==}
     engines: {node: '>=22'}
 
   '@atproto/lexicon@0.6.2':
@@ -196,12 +196,12 @@ packages:
     resolution: {integrity: sha512-VS8XHaBMGdq60xwRI5zQmXzsMF1hU7NKPjmkdr65tJdrv2z0VW77mG01Ui19Xh9O0mUc/LG6GEhwVrabB9Txow==}
     engines: {node: '>=18.7.0'}
 
-  '@atproto/space@0.1.1':
-    resolution: {integrity: sha512-O9V+1muhBoK0MQXCijY8U4+PWxws2yIMC/Sm0ujl52ND+16wgVxA7Rz0YO1Ls/cWKx9MoroHpay57MsaCKEvhg==}
+  '@atproto/space@0.1.3':
+    resolution: {integrity: sha512-eAYpql9SpxY00knttHMMkg7ARiE/doxCo9r2pGlcNLBTKQEux/Vh0eumehkzqED4f6lxoqV+q+kfgVpSVbtb2Q==}
     engines: {node: '>=22'}
 
-  '@atproto/star@0.1.1':
-    resolution: {integrity: sha512-WuJEkM5IYX/6xt+mzQnd9ndXy35Ma58BPG8ArznQ7Fd0PjD3/jFSjGLbTBgY0XRRKqGH+O9Uk3/4SEbJpKmqSQ==}
+  '@atproto/star@0.1.2':
+    resolution: {integrity: sha512-TwVsUg6c624UEWO8icUdkN0qZtXc8aioRyMXJnVOkbKefRGJmwJ55F+HEwE3IzrRiS3FXm2GPZbmDvY4+m9gsQ==}
     engines: {node: '>=22'}
 
   '@atproto/syntax@0.4.2':
@@ -641,12 +641,8 @@ packages:
   '@levischuck/tiny-cbor@0.2.13':
     resolution: {integrity: sha512-cGi6gJbe8/gC11KLNeBSUlq6jyuPTO4xQWka+8xn3m3JROdW062nu/x156z/7N4TnhMMBKSNOOpNw7++prLr5Q==}
 
-  '@noble/curves@1.9.7':
-    resolution: {integrity: sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw==}
-    engines: {node: ^14.21.3 || >=16}
-
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
+  '@noble/curves@1.9.8':
+    resolution: {integrity: sha512-TguATpochbk7GqXasVogpMFl19U9bflgy5P8XWCo1LXwAieDrKaA4vh5/vkolYqfrdSkqcCfWFxyD4MVGDE+Sg==}
     engines: {node: ^14.21.3 || >=16}
 
   '@noble/hashes@1.8.2':
@@ -982,8 +978,8 @@ packages:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
     engines: {node: 6.* || 8.* || >= 10.*}
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   ieee754@1.2.1:
@@ -1420,23 +1416,23 @@ snapshots:
       '@atcute/atproto': 3.1.12(@atcute/lexicons@1.3.1)
       '@atcute/lexicons': 1.3.1
 
-  '@atcute/car@5.1.2(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)':
+  '@atcute/car@5.1.2(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)':
     dependencies:
-      '@atcute/cbor': 2.3.8(@atcute/cid@2.5.0)
+      '@atcute/cbor': 2.3.9(@atcute/cid@2.5.0)
       '@atcute/cid': 2.5.0
-      '@atcute/uint8array': 1.2.1
+      '@atcute/uint8array': 1.2.2
       '@atcute/varint': 2.0.3
 
-  '@atcute/cbor@2.3.8(@atcute/cid@2.5.0)':
+  '@atcute/cbor@2.3.9(@atcute/cid@2.5.0)':
     dependencies:
       '@atcute/cid': 2.5.0
-      '@atcute/multibase': 1.2.5
-      '@atcute/uint8array': 1.2.1
+      '@atcute/multibase': 1.2.6
+      '@atcute/uint8array': 1.2.2
 
   '@atcute/cid@2.5.0':
     dependencies:
-      '@atcute/multibase': 1.2.5
-      '@atcute/uint8array': 1.2.1
+      '@atcute/multibase': 1.2.6
+      '@atcute/uint8array': 1.2.2
 
   '@atcute/client@4.2.2(@atcute/lexicons@1.3.1)':
     dependencies:
@@ -1445,8 +1441,8 @@ snapshots:
 
   '@atcute/crypto@2.4.4':
     dependencies:
-      '@atcute/multibase': 1.2.5
-      '@atcute/uint8array': 1.2.1
+      '@atcute/multibase': 1.2.6
+      '@atcute/uint8array': 1.2.2
       '@noble/secp256k1': 3.3.0
 
   '@atcute/identity-resolver@1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)':
@@ -1465,18 +1461,18 @@ snapshots:
     dependencies:
       '@atcute/identity': 1.1.5(@atcute/lexicons@1.3.1)
       '@atcute/lexicons': 1.3.1
-      '@atcute/uint8array': 1.2.1
-      '@atcute/util-text': 1.3.4
+      '@atcute/uint8array': 1.2.2
+      '@atcute/util-text': 1.3.5
       '@badrap/valita': 0.4.6
 
-  '@atcute/lexicon-resolver@0.1.7(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity-resolver@1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1))(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)':
+  '@atcute/lexicon-resolver@0.1.7(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity-resolver@1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1))(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)':
     dependencies:
       '@atcute/crypto': 2.4.4
       '@atcute/identity': 1.1.5(@atcute/lexicons@1.3.1)
       '@atcute/identity-resolver': 1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)
       '@atcute/lexicon-doc': 2.2.1(@atcute/lexicons@1.3.1)
       '@atcute/lexicons': 1.3.1
-      '@atcute/repo': 0.1.5(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)
+      '@atcute/repo': 0.1.5(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)
       '@atcute/util-fetch': 1.0.5
       '@badrap/valita': 0.4.6
     transitivePeerDependencies:
@@ -1485,44 +1481,44 @@ snapshots:
 
   '@atcute/lexicons@1.3.1':
     dependencies:
-      '@atcute/uint8array': 1.2.1
-      '@atcute/util-text': 1.3.4
+      '@atcute/uint8array': 1.2.2
+      '@atcute/util-text': 1.3.5
       '@standard-schema/spec': 1.1.0
       esm-env: 1.2.2
 
-  '@atcute/mst@1.1.1(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)':
+  '@atcute/mst@1.1.1(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)':
     dependencies:
-      '@atcute/cbor': 2.3.8(@atcute/cid@2.5.0)
+      '@atcute/cbor': 2.3.9(@atcute/cid@2.5.0)
       '@atcute/cid': 2.5.0
-      '@atcute/uint8array': 1.2.1
+      '@atcute/uint8array': 1.2.2
 
-  '@atcute/multibase@1.2.5':
+  '@atcute/multibase@1.2.6':
     dependencies:
-      '@atcute/uint8array': 1.2.1
+      '@atcute/uint8array': 1.2.2
 
-  '@atcute/repo@0.1.5(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)':
+  '@atcute/repo@0.1.5(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)':
     dependencies:
-      '@atcute/car': 5.1.2(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)
-      '@atcute/cbor': 2.3.8(@atcute/cid@2.5.0)
+      '@atcute/car': 5.1.2(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)
+      '@atcute/cbor': 2.3.9(@atcute/cid@2.5.0)
       '@atcute/cid': 2.5.0
       '@atcute/crypto': 2.4.4
       '@atcute/lexicons': 1.3.1
-      '@atcute/mst': 1.1.1(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)
-      '@atcute/uint8array': 1.2.1
+      '@atcute/mst': 1.1.1(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)
+      '@atcute/uint8array': 1.2.2
 
-  '@atcute/tid@1.1.4':
+  '@atcute/tid@1.1.5':
     dependencies:
       '@atcute/time-ms': 1.3.3
 
   '@atcute/time-ms@1.3.3': {}
 
-  '@atcute/uint8array@1.2.1': {}
+  '@atcute/uint8array@1.2.2': {}
 
   '@atcute/util-fetch@1.0.5':
     dependencies:
       '@badrap/valita': 0.4.6
 
-  '@atcute/util-text@1.3.4':
+  '@atcute/util-text@1.3.5':
     dependencies:
       unicode-segmenter: 0.17.3
 
@@ -1545,13 +1541,13 @@ snapshots:
 
   '@atproto/crypto@0.4.5':
     dependencies:
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       '@noble/hashes': 1.8.2
       uint8arrays: 3.0.0
 
   '@atproto/crypto@0.5.9':
     dependencies:
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.8
       '@noble/hashes': 1.8.2
       uint8arrays: 5.1.1
 
@@ -1579,9 +1575,9 @@ snapshots:
       multiformats: 9.9.0
       tslib: 2.9.1
 
-  '@atproto/lex-cbor@0.1.12':
+  '@atproto/lex-cbor@0.1.13':
     dependencies:
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-data': 0.1.13
       cborg: 4.5.8
       tslib: 2.9.1
 
@@ -1607,11 +1603,11 @@ snapshots:
       uint8arrays: 3.0.0
       unicode-segmenter: 0.14.5
 
-  '@atproto/lex-data@0.1.12':
+  '@atproto/lex-data@0.1.13':
     dependencies:
       multiformats: 13.4.2
       tslib: 2.9.1
-      unicode-segmenter: 0.14.5
+      unicode-segmenter: 0.17.3
 
   '@atproto/lex-json@0.0.11':
     dependencies:
@@ -1625,12 +1621,12 @@ snapshots:
 
   '@atproto/lex-json@0.1.11':
     dependencies:
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-data': 0.1.13
       tslib: 2.9.1
 
-  '@atproto/lex-schema@0.4.1':
+  '@atproto/lex-schema@0.4.3':
     dependencies:
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-data': 0.1.13
       '@atproto/syntax': 0.8.0
       '@standard-schema/spec': 1.1.0
       tslib: 2.9.1
@@ -1666,21 +1662,21 @@ snapshots:
       varint: 6.0.0
       zod: 3.25.76
 
-  '@atproto/space@0.1.1':
+  '@atproto/space@0.1.3':
     dependencies:
       '@atproto/crypto': 0.5.9
-      '@atproto/lex-cbor': 0.1.12
-      '@atproto/lex-data': 0.1.12
-      '@atproto/lex-schema': 0.4.1
-      '@atproto/star': 0.1.1
+      '@atproto/lex-cbor': 0.1.13
+      '@atproto/lex-data': 0.1.13
+      '@atproto/lex-schema': 0.4.3
+      '@atproto/star': 0.1.2
       '@atproto/syntax': 0.8.0
       '@noble/hashes': 1.8.2
       structured-headers: 1.0.1
 
-  '@atproto/star@0.1.1':
+  '@atproto/star@0.1.2':
     dependencies:
-      '@atproto/lex-cbor': 0.1.12
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-cbor': 0.1.13
+      '@atproto/lex-data': 0.1.13
 
   '@atproto/syntax@0.4.2': {}
 
@@ -1840,14 +1836,14 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@getcirrus/oauth-provider@0.8.0(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))':
+  '@getcirrus/oauth-provider@0.8.0(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))':
     dependencies:
       '@atcute/crypto': 2.4.4
       '@atcute/identity': 1.1.5(@atcute/lexicons@1.3.1)
       '@atcute/identity-resolver': 1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)
-      '@atcute/lexicon-resolver': 0.1.7(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity-resolver@1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1))(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)
+      '@atcute/lexicon-resolver': 0.1.7(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity-resolver@1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1))(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)
       '@atcute/lexicons': 1.3.1
-      '@atcute/repo': 0.1.5(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)
+      '@atcute/repo': 0.1.5(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicons@1.3.1)
       '@atproto/oauth-scopes': 0.6.0
       '@atproto/oauth-types': 0.6.3
       '@atproto/syntax': 0.8.0
@@ -1861,25 +1857,25 @@ snapshots:
     dependencies:
       '@atcute/atproto': 3.1.12(@atcute/lexicons@1.3.1)
       '@atcute/bluesky': 3.3.5(@atcute/lexicons@1.3.1)
-      '@atcute/cbor': 2.3.8(@atcute/cid@2.5.0)
+      '@atcute/cbor': 2.3.9(@atcute/cid@2.5.0)
       '@atcute/cid': 2.5.0
       '@atcute/client': 4.2.2(@atcute/lexicons@1.3.1)
       '@atcute/identity': 1.1.5(@atcute/lexicons@1.3.1)
       '@atcute/identity-resolver': 1.2.3(@atcute/identity@1.1.5(@atcute/lexicons@1.3.1))(@atcute/lexicons@1.3.1)
       '@atcute/lexicons': 1.3.1
-      '@atcute/tid': 1.1.4
+      '@atcute/tid': 1.1.5
       '@atproto/crypto': 0.4.5
       '@atproto/lex-cbor': 0.0.3
       '@atproto/lex-data': 0.0.3
       '@atproto/lex-json': 0.0.11
       '@atproto/repo': 0.8.13
       '@clack/prompts': 0.11.0
-      '@getcirrus/oauth-provider': 0.8.0(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))
+      '@getcirrus/oauth-provider': 0.8.0(@atcute/cbor@2.3.9(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/lexicon-doc@2.2.1(@atcute/lexicons@1.3.1))
       '@getcirrus/spaces': 0.3.0
       '@simplewebauthn/server': 13.3.3
       bcryptjs: 3.0.3
       citty: 0.1.6
-      hono: 4.13.27
+      hono: 4.13.28
       jose: 6.3.1
       picocolors: 1.1.1
       qrcode: 1.5.4
@@ -1891,13 +1887,13 @@ snapshots:
     dependencies:
       '@atcute/cid': 2.5.0
       '@atcute/lexicons': 1.3.1
-      '@atcute/tid': 1.1.4
+      '@atcute/tid': 1.1.5
       '@atproto/crypto': 0.5.9
-      '@atproto/lex-cbor': 0.1.12
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-cbor': 0.1.13
+      '@atproto/lex-data': 0.1.13
       '@atproto/lex-json': 0.1.11
-      '@atproto/space': 0.1.1
-      hono: 4.13.27
+      '@atproto/space': 0.1.3
+      hono: 4.13.28
       jose: 5.10.0
 
   '@hexagon/base64@1.1.28': {}
@@ -2024,11 +2020,9 @@ snapshots:
 
   '@levischuck/tiny-cbor@0.2.13': {}
 
-  '@noble/curves@1.9.7':
+  '@noble/curves@1.9.8':
     dependencies:
-      '@noble/hashes': 1.8.0
-
-  '@noble/hashes@1.8.0': {}
+      '@noble/hashes': 1.8.2
 
   '@noble/hashes@1.8.2': {}
 
@@ -2351,7 +2345,7 @@ snapshots:
 
   get-caller-file@2.0.5: {}
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
   ieee754@1.2.1: {}
 
